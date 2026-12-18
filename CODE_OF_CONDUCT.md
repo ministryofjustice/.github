@@ -2,7 +2,7 @@
 
 Contributors to repositories hosted in `ministryofjustice` are expected to
 follow the Contributor Covenant Code of
-Conduct, and those working within Government are also expected to follow the Civil Service Code 
+Conduct, and those working within Government are also expected to follow the Civil Service Code
 
 ## Civil Service Code
 
@@ -10,10 +10,11 @@ The [Civil Service Code](https://www.gov.uk/government/publications/civil-servic
 
 ## Contributor Covenant Code of Conduct
 
-> Note: 
-> * where the code of conduct says "project" we mean Ministry of Justice, `ministryofjustice` and all repositories hosted within it. 
-> * where the code of conduct says "maintainer" we mean `ministryofjustice` repository owners
-> * where the code of conduct says "leadership" we mean both `ministryofjustice` organisation owners, line managers, and other leadership within Ministry of Justice
+> Note:
+>
+> - where the code of conduct says "project" we mean Ministry of Justice, `ministryofjustice` and all repositories hosted within it.
+> - where the code of conduct says "maintainer" we mean `ministryofjustice` repository owners
+> - where the code of conduct says "leadership" we mean both `ministryofjustice` organisation owners, line managers, and other leadership within Ministry of Justice
 
 ### Our Pledge
 
@@ -29,21 +30,21 @@ orientation.
 Examples of behavior that contributes to creating a positive environment
 include:
 
-* Using welcoming and inclusive language
-* Being respectful of differing viewpoints and experiences
-* Gracefully accepting constructive criticism
-* Focusing on what is best for the community
-* Showing empathy towards other community members
+- Using welcoming and inclusive language
+- Being respectful of differing viewpoints and experiences
+- Gracefully accepting constructive criticism
+- Focusing on what is best for the community
+- Showing empathy towards other community members
 
 Examples of unacceptable behavior by participants include:
 
-* The use of sexualized language or imagery and unwelcome sexual attention or
+- The use of sexualized language or imagery and unwelcome sexual attention or
   advances
-* Trolling, insulting/derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or electronic
+- Trolling, insulting/derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing others' private information, such as a physical or electronic
   address, without explicit permission
-* Other conduct which could reasonably be considered inappropriate in a
+- Other conduct which could reasonably be considered inappropriate in a
   professional setting
 
 ### Our Responsibilities
@@ -62,7 +63,7 @@ threatening, offensive, or harmful.
 
 This Code of Conduct applies both within project spaces and in public spaces
 when an individual is representing the project or its community. Examples of
-representing a project or community include using an official project e-mail
+representing a project or community include using an official project email
 address, posting via an official social media account, or acting as an appointed
 representative at an online or offline event. Representation of a project may be
 further defined and clarified by project maintainers.
@@ -70,7 +71,8 @@ further defined and clarified by project maintainers.
 ### Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the project team at hosting-leads@digital.justice.gov.uk. All
+reported by contacting the project team at
+[hosting-leads@digital.justice.gov.uk](mailto:hosting-leads@digital.justice.gov.uk). All
 complaints will be reviewed and investigated and will result in a response that
 is deemed necessary and appropriate to the circumstances. The project team is
 obligated to maintain confidentiality with regard to the reporter of an incident.
@@ -83,7 +85,6 @@ members of the project's leadership.
 ### Attribution
 
 This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 1.4,
-available at https://www.contributor-covenant.org/version/1/4/code-of-conduct.html
+available at the [Contributor Covenant Code of Conduct](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html).
 
 [homepage]: https://www.contributor-covenant.org
-
