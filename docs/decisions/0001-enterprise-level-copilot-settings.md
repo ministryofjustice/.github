@@ -10,10 +10,10 @@ Superseded by [0002](./0002-enterprise-ai-controls.md)
 
 ## Context
 
-In preperation for the rollout of GitHub CoPilot across MoJ, members from the github administration group paired together to set initial enteprise level settings.
+In preparation for the rollout of GitHub Copilot across MOJ, members from the GitHub administration group worked together to set the initial enterprise-level settings.
 These defaults will then be inherited by each of the organisations within the MoJ Enterprise ([Ministry of Justice](https://github.com/ministryofjustice), [ministryofjustice-test](https://github.com/ministryofjustice-test), [MoJ Analytical Services](https://github.com/moj-analytical-services), [CICA](https://github.com/CriminalInjuriesCompensationAuthority)).
 
-These were set on the Ministry of Justice (UK) Enterprise, at the CoPilot Policy level.
+These were set on the Ministry of Justice (UK) Enterprise, at the Copilot Policy level.
 
 We chose a cautious approach, limiting access to less familiar options upfront rather than granting full access initially and having to revoke it later. Please note, this is not a definitive set of rules and specific policies will likely change over time.
 
@@ -65,7 +65,7 @@ No pattern currently set
 | OpenAI GPT-5.2-Codex                  | Let organisations decide | Enabled                                  |
 | OpenAI GPT-5.3-Codex                  | Let organisations decide | Enabled                                  |
 | OpenAI GPT-5.4                        | Let organisations decide | Enabled                                  |
-| OpenAI GPT-5.4 mini                  | Let organisations decide | Enabled                                  |
+| OpenAI GPT-5.4 mini                   | Let organisations decide | Enabled                                  |
 | OpenAI GPT-5.5                        | Let organisations decide | Enabled                                  |
 | xAI Grok Code Fast 1                  | Disabled everywhere      | Disabled by Enterprise                   |
 
@@ -93,7 +93,7 @@ Disabled
 
 ### Copilot Chat in GitHub Mobile
 
-Disabled - There are few instances in MoJ where phone access of Github is required.
+Disabled - There are few instances in MOJ where phone access of GitHub is required.
 
 ### Copilot Extensions
 
@@ -148,7 +148,7 @@ Disabled
 ### 13/11/2025 ([source](https://github.com/ministryofjustice/.github/pull/21))
 
 - Enable GitHub Copilot CLI - Allows similar experience to GitHub Copilot via Visual Studio Code, but is editor agnostic
-- Enable MCP servers - MCP enhances agent mode capabilities, see https://github.com/ministryofjustice/modernisation-platform-environments/pull/13738 for experimental usage
+- Enable MCP servers - MCP enhances agent mode capabilities; see [the experimental usage](https://github.com/ministryofjustice/modernisation-platform-environments/pull/13738).
 - Disable Copilot Spark - Provides a similar capability to Copilot Agents which are disabled
 
 ### 25/11/2025 ([source](https://github.com/ministryofjustice/.github/pull/23))
@@ -209,7 +209,7 @@ Disabled
 
 - Enable Claude Opus 4.7
 
-### 01/05/2026 (source](https://github.com/ministryofjustice/.github/pull/41))
+### 01/05/2026 ([source](https://github.com/ministryofjustice/.github/pull/41))
 
 - Enable OpenAI GPT 5.5
 

@@ -149,7 +149,7 @@ Status: Enabled
 
 #### Store local sessions in the Cloud
 
-_If enabled, CLI and VSCode sessions are stored in the cloud._
+_If enabled, CLI and Visual Studio Code sessions are stored in the cloud._
 
 Status: View from cloud
 
@@ -199,7 +199,7 @@ Status: Enabled everywhere
 
 #### Copilot Memory (Preview)
 
-_Members can use [Copilot Memory](https://docs.github.com/copilot/concepts/agents/copilot-memory) to store facts about repositories and personal preferences about how they want to interact with Copilot. These are available to agents in future sessions. Users can turn this off at any time, regardless of enterprise or organization policy. Learn more in the [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This preview is governed by [GitHub's pre-release terms](https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms)._
+_Members can use [Copilot Memory](https://docs.github.com/copilot/concepts/agents/copilot-memory) to store facts about repositories and personal preferences about how they want to interact with Copilot. These are available to agents in future sessions. Users can turn this off at any time, regardless of enterprise or organization policy. Learn more in the [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This preview is governed by [GitHub's prerelease terms](https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms)._
 
 Status: Disabled everywhere
 
@@ -211,7 +211,7 @@ Status: Disabled everywhere
 
 #### Bring Your Own Language Model Key in Select IDEs
 
-_Enable the use of your own third-party language model API keys for VS Code and JetBrains. [Learn more](https://code.visualstudio.com/docs/copilot/customization/language-models#_bring-your-own-language-model-key)._
+_Enable the use of your own third-party language model API keys for Visual Studio Code and JetBrains. [Learn more](https://code.visualstudio.com/docs/copilot/customization/language-models#_bring-your-own-language-model-key)._
 
 Status: Enabled everywhere
 
