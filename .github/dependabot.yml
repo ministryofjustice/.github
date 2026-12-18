@@ -30,7 +30,13 @@ updates:
       prefix: ":dependabot: github-actions"
     cooldown:
       default-days: 7
+      exclude:
+        - "ministryofjustice/actions/*"
     directory: "/"
+    groups:
+      ministryofjustice-actions:
+        patterns:
+          - "ministryofjustice/actions/*"
     open-pull-requests-limit: 15
     schedule:
       interval: "daily"
